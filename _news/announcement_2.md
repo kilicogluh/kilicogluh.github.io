@@ -9,5 +9,3 @@ Congratulations to Shufan Ming for successfully defending her PhD
 thesis ''Enhancing Accessibility of Biomedical Literature with
 Knowledge-Guided Large Language Models''. We wish her every success as
 she begins a new position as an applied scientist at Microsoft!
-
-

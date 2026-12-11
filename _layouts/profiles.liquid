@@ -27,7 +27,8 @@ layout: page
                     (min-width: 576px) 30vw, 95vw
                   {% endcapture %}
 
-                  {% include figure.liquid
+                  {%
+                    include figure.liquid
                     loading="eager"
                     path=profile_image_path
                     class=profile_image_class
@@ -46,10 +47,9 @@ layout: page
               <div class="clearfix">
                 {% if profile.content %}
                   {% capture profile_content %}{% include_relative {{ profile.content }} %}{% endcapture %}
-		  {{ profile_content | markdownify }}
+                  {{ profile_content | markdownify }}
                 {% endif %}
               </div>
-
             {% endfor %}
           </section>
         {% endif %}
@@ -57,4 +57,3 @@ layout: page
     {% endif %}
   </article>
 </div>
-

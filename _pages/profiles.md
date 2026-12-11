@@ -77,7 +77,7 @@ sections:
     profiles:
       - align: left
         image: linh-hoang.jpg
-        content: 
+        content:
         image_circular: false
         more_info: >
           <p>Linh Hoang, PhD (Information Science), 2022</p><br>
@@ -85,7 +85,7 @@ sections:
 
       - align: left
         image: sarol.jpg
-        content: 
+        content:
         image_circular: false
         more_info: >
           <p>Janina Sarol, PhD (Informatics), 2025</p><br>
@@ -93,7 +93,7 @@ sections:
 
       - align: left
         image: lanjiang.jpg
-        content: 
+        content:
         image_circular: false
         more_info: >
           <p>Lan Jiang, PhD (Information Science), 2026</p><br>
