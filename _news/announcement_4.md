@@ -1,8 +1,11 @@
 ---
 layout: post
-date: 2026-02-01 07:59:00-0400
+date: 2026-07-30 07:59:00-0400
 inline: true
 related_posts: false
 ---
 
-Our review paper ''[A Narrative Review of Knowledge Resources for Complementary and Integrative Health](https://doi.org/10.1016/j.tjnut.2026.101461)” led by Robin Austin, Marcelo Fiszman, and Evan Guerra has been published in The Journal of Nutrition!
+Congratulations to Mengfei Lan for successfully defending her PhD thesis
+''Large Language Models for Argument Mining in Biomedical Literature
+''. We wish her every success as she begins a position as an applied
+scientist at Amazon!

@@ -1,10 +1,16 @@
 ---
 layout: post
-date: 2026-07-02 07:59:00-0400
+date: 2026-10-06 07:59:00-0400
 inline: true
 related_posts: false
 ---
 
-Congratulations to Mengfei Lan for [oral presentation](https://aclanthology.org/2026.acl-short.62/) at [ACL 2026](https://2026.aclweb.org/), Sylvey Lin for [oral presentation](https://aclanthology.org/2026.bionlp-1.64/) at the co-located BioNLP 2026, and Yikun Han for [poster presentation](https://aclanthology.org/2026.bionlp-1.50/) at BioNLP 2026!
+Congratulations to Lan Jiang for the publication of her paper
+"[SPIRIT-CONSORT-ELM: element-level annotated dataset and large
+language model approach for assessing randomized controlled trial
+reporting](https://www.nature.com/articles/s41746-026-03318-6)" in npj
+Digital Medicine! 
+
+
 
 

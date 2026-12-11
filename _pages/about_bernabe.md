@@ -1,0 +1,1 @@
+My research focuses on understanding how foundational ontologies can enhance AI/ML approaches, such as natural language processing. During my PhD, I developed methods to make data more Findable, Accessible, Interoperable, and Reusable (FAIR) and investigated the role of ontologies in improving link prediction for Graph Neural Network (GNN) applications.

@@ -1,11 +1,14 @@
 ---
 layout: post
 #title: A long announcement with details
-date: 2026-04-15 16:11:00-0400
+date: 2026-09-23 16:11:00-0400
 inline: true
 related_posts: false
 ---
 
-Congratulations to Lan Jiang for successfully defending her PhD thesis ''Effective and Fair Writing Assessment with Large Language Models''. We wish her every success as she begins her postdoctoral position at Yale University!
+Our [scientific obituary](https://doi.org/10.1093/jamiaopen/ooag187) for my long-time mentor Tom Rindflesch has been
+published in JAMIA Open. Rest in peace, Tom!
+
+
 
 
