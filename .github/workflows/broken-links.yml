@@ -44,13 +44,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       
-      - name: Check runner CA certificates
+      - name: Inspect SSL certificate chains
         run: |
-          cat /etc/os-release
-          ls -l /etc/ssl/certs/ca-certificates.crt
-          dpkg -l ca-certificates || true
-          curl -V
-          env | grep -iE 'SSL_CERT|CURL_CA|REQUESTS_CA' || true 
+          echo "=== Illinois ==="
+          echo | openssl s_client -connect illinois.edu:443 -servername illinois.edu -showcerts -verify_return_error 2>&1 | tail -40
+
+          echo "=== UIC Psychology ==="
+          echo | openssl s_client -connect www.psych.uic.edu:443 -servername www.psych.uic.edu -showcerts -verify_return_error 2>&1 | tail -40
       
       - name: Diagnose SSL certificates
         run: |
