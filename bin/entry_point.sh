@@ -2,7 +2,21 @@
 
 CONFIG_FILE=_config.yml 
 
-/bin/bash -c "rm -f Gemfile.lock && exec jekyll serve --watch --port=8080 --host=0.0.0.0 --livereload --verbose --trace --force_polling"&
+#/bin/bash -c "rm -f Gemfile.lock && exec jekyll serve --watch --port=8080 --host=0.0.0.0 --livereload --verbose --trace --force_polling"&
+
+start_jekyll() {
+    bundle exec jekyll serve \
+        --watch \
+        --port=8080 \
+        --host=0.0.0.0 \
+        --livereload \
+        --verbose \
+        --trace \
+        --force_polling &
+    jekyll_pid=$!
+}
+
+start_jekyll
 
 while true; do
 
@@ -11,11 +25,13 @@ while true; do
   if [ $? -eq 0 ]; then
  
     echo "Change detected to $CONFIG_FILE, restarting Jekyll"
+    kill "$jekyll_pid" 2>/dev/null || true
+    wait "$jekyll_pid" 2>/dev/null || true
+    start_jekyll
+#    jekyll_pid=$(pgrep -f jekyll)
+#    kill -KILL $jekyll_pid
 
-    jekyll_pid=$(pgrep -f jekyll)
-    kill -KILL $jekyll_pid
-
-    /bin/bash -c "rm -f Gemfile.lock && exec jekyll serve --watch --port=8080 --host=0.0.0.0 --livereload --verbose --trace --force_polling"&
+#    /bin/bash -c "rm -f Gemfile.lock && exec jekyll serve --watch --port=8080 --host=0.0.0.0 --livereload --verbose --trace --force_polling"&
 
   fi
 
