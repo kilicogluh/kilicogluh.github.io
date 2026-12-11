@@ -46,8 +46,8 @@ jobs:
       
       - name: Diagnose SSL certificates
         run: |
-          curl -Iv https://illinois.edu/
-          curl -Iv https://www.psych.uic.edu/profile/neil-r-smalheiser
+          curl -Iv https://illinois.edu/ || true
+          curl -Iv https://www.psych.uic.edu/profile/neil-r-smalheiser || true
           
       - name: Link Checker 🔗
         uses: lycheeverse/lychee-action@v1.9.0
