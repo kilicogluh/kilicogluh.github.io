@@ -50,7 +50,7 @@ jobs:
           ls -l /etc/ssl/certs/ca-certificates.crt
           dpkg -l ca-certificates || true
           curl -V
-          env | grep -iE 'SSL_CERT|CURL_CA|REQUESTS_CA' || true
+          env | grep -iE 'SSL_CERT|CURL_CA|REQUESTS_CA' || true 
       
       - name: Diagnose SSL certificates
         run: |
